@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"app\":\"pc\",\"version\":\"1.1.52\",\"web\":{\"url\":\"https://agroganard.github.io/agroganard-tablet-ota/pc/web-1.1.52.zip\",\"sha256\":\"3142759b9e64e68c71576981c397a54f9fa64ffe07af07cb918018cf8f6ab3ec\",\"bytes\":12070215},\"api\":{\"url\":\"https://agroganard.github.io/agroganard-tablet-ota/pc/api-1.1.52.zip\",\"sha256\":\"856007c4c75e4b76de0a5909f0f8efc351adf0f04c4a144b79ed2fa47a2879ca\",\"bytes\":70740926},\"minNativeVersion\":\"1.1.0\",\"minMigration\":\"V0106\",\"publishedAt\":\"2026-12-06T16:56:29.664Z\",\"notes\":\"OTA pc 1.1.52 (f2ae5f8)\"}",
+  "signature": "sL6aUfBazX+vKP9/qmUkNcxdY+3lPcprouCcaiXpmWnAyJYyTC6dGWA1NFAPCQCw9TlFgaoP8I8TeeXljDurCg=="
+}
