@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"app\":\"erp\",\"version\":\"1.1.63\",\"url\":\"https://agroganard.github.io/agroganard-tablet-ota/erp/erp-1.1.63.zip\",\"sha256\":\"fe72a4266fc5214082c8df88ce5880e03fc45f3773f3fd9b3dc84850a83d9d28\",\"minNativeVersion\":\"1.0.0\",\"minContract\":1,\"publishedAt\":\"2026-12-10T23:28:06.726Z\",\"notes\":\"OTA erp 1.1.63 (9e99db7)\"}",
+  "signature": "peOm0UvKiyGzn9o6J1M+OpgE1wiOQrI5ecuFBOl+zTvJ6oPFWaL7KoOabqSQ9A0o0OzYB7BzCq4F3bW9umfEAg=="
+}

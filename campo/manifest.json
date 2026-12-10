@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"app\":\"campo\",\"version\":\"1.1.63\",\"url\":\"https://agroganard.github.io/agroganard-tablet-ota/campo/campo-1.1.63.zip\",\"sha256\":\"80335fdc7d64063e12d281797143e168a63549508d6e22a675f974462442f7b1\",\"minNativeVersion\":\"1.0.0\",\"minContract\":1,\"publishedAt\":\"2026-12-10T23:28:06.840Z\",\"notes\":\"OTA campo 1.1.63 (9e99db7)\"}",
+  "signature": "VAqvmC4xjPpccioPszx3kLiVw2MgJpYQYdXL9B5YHhjuCLWTPKBZvxaJTXMiwGDJqODB6kv5ygmtiehNLGvVDA=="
+}
